@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liberty Ridge Roofing | Architectural Roofing &amp; Portfolio</title>
+  <meta name="description" content="Liberty Ridge Roofing — Precision residential &amp; commercial roofing portfolio. Standing-seam metal, architectural shingles, and 24/7 storm restoration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>24/7 Emergency Storm Dispatch Active • Same-Day Drone Inspections</span>
+      </div>
+      <div class="top-bar-meta">
+        <span>GAF Master Elite® #ME-48219</span>
+        <span class="divider">•</span>
+        <a href="tel:+18005550194">(800) 555-0194</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Liberty Ridge Roofing Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+            <path d="M3 16L14 5L25 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M8 22L14 16L20 22" stroke="#9CE82C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Liberty Ridge</strong>
+          <small>ROOFING &amp; EXTERIORS</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#portfolio">Portfolio</a>
+        <a href="#services">Services</a>
+        <a href="#estimator">Cost Estimator</a>
+        <a href="#process">Process</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline-light btn-sm" data-open-modal="inspection">Free Roof Audit</button>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#services">Services</a>
+      <a href="#estimator">Cost Estimator</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <button class="btn btn-primary btn-full" data-open-modal="inspection">Book Free Inspection</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-glow hero-glow-1" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-2" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="badge-lime">TOP RATED 2026</span>
+            <span>Architectural &amp; Storm-Grade Roofing</span>
+          </div>
+
+          <h1 class="hero-title">
+            Roofs Engineered to <span class="text-gradient">Outlast Every Storm.</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Liberty Ridge Roofing blends architectural precision with certified storm-grade materials. Explore our completed residential &amp; commercial portfolio backed by a 50-year transferable warranty.
+          </p>
+
+          <div class="hero-cta-group">
+            <button class="btn btn-primary btn-lg" data-open-modal="inspection">
+              Get Your Free Roof Quote
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <a href="#portfolio" class="btn btn-glass btn-lg">
+              Explore 1,450+ Projects
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong class="counter" data-target="1450" data-suffix="+">0</strong>
+              <span>Roofs Completed</span>
+            </div>
+            <div class="metric-item">
+              <strong>4.9<span class="star">★</span></strong>
+              <span>680+ Verified Reviews</span>
+            </div>
+            <div class="metric-item">
+              <strong class="counter" data-target="50" data-suffix="-Yr">0</strong>
+              <span>Transferable Warranty</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="assets/hero-roof.jpg" alt="Liberty Ridge Roofing matte charcoal standing-seam and architectural shingle home at golden hour" loading="eager" />
+            <div class="floating-card floating-card-top">
+              <span class="floating-icon">🛡️</span>
+              <div>
+                <strong>Class 4 Impact Rated</strong>
+                <small>Up to 28% insurance discount</small>
+              </div>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <div class="floating-badge-row">
+                <span class="badge-lime">LIVE PROJECT</span>
+                <span class="mono">4,200 SQ FT</span>
+              </div>
+              <strong>Oakridge Manor — Standing Seam</strong>
+              <small>Completed in 48 hours • Zero punch-list items</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Marquee / Certifications -->
+    <section class="trust-strip" aria-label="Certifications and Partner Brands">
+      <div class="container trust-inner">
+        <span class="trust-label">CERTIFIED INSTALLER FOR</span>
+        <div class="trust-logos">
+          <span>GAF MASTER ELITE®</span>
+          <span>OWENS CORNING PLATINUM</span>
+          <span>CERTAINTEED SELECT</span>
+          <span>VELUX SKYLIGHTS</span>
+          <span>BELDEN STANDING SEAM</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dynamic Filterable Portfolio -->
+    <section class="section section-light" id="portfolio">
+      <div class="container">
+        <div class="section-header-row">
+          <div>
+            <span class="section-tag">FEATURED WORK</span>
+            <h2 class="section-title">Craftsmanship Portfolio</h2>
+            <p class="section-desc">Filter through real residential and commercial transformations across standing-seam metal, architectural shingles, and storm restoration.</p>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter Portfolio Projects">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All Projects</button>
+            <button class="filter-btn" data-filter="metal" role="tab" aria-selected="false">Standing-Seam Metal</button>
+            <button class="filter-btn" data-filter="shingle" role="tab" aria-selected="false">Architectural Shingle</button>
+            <button class="filter-btn" data-filter="storm" role="tab" aria-selected="false">Storm Restoration</button>
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Populated dynamically by script.js for crisp filtering & case study modal -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Bento Grid -->
+    <section class="section section-dark" id="services">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag tag-lime">OUR EXPERTISE</span>
+          <h2 class="section-title text-white">Complete Exterior Protection</h2>
+          <p class="section-desc text-muted-light">Every system is engineered as a unified weather barrier—from synthetic ice-and-water shields to precision ridge ventilation.</p>
+        </div>
+
+        <div class="services-bento">
+          <article class="service-card service-featured">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="badge-lime">MOST POPULAR</span>
+            </div>
+            <h3>Full Architectural Roof Replacement</h3>
+            <p>Complete tear-off to bare decking, rot inspection, synthetic underlayment, and GAF Timberline® HDZ or Owens Corning Duration® systems installed in 1–2 days.</p>
+            <ul class="service-specs">
+              <li>130 MPH Wind Warranty</li>
+              <li>Magnetic Nail Sweep Included</li>
+              <li>50-Year Non-Prorated Coverage</li>
+            </ul>
+            <button class="service-link" data-open-modal="inspection">Request Replacement Quote →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">02</span>
+            </div>
+            <h3>Standing-Seam Metal Systems</h3>
+            <p>24-gauge Kynar 500® concealed-fastener steel and aluminum panels built for 60+ years of maintenance-free performance and solar readiness.</p>
+            <button class="service-link" data-open-modal="inspection">Explore Metal Specs →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">03</span>
+            </div>
+            <h3>24/7 Storm &amp; Hail Restoration</h3>
+            <p>Emergency tarping within 3 hours, forensic hail documentation, and direct Xactimate® insurance claim coordination so nothing is missed.</p>
+            <button class="service-link" data-open-modal="inspection">Book Storm Audit →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">04</span>
+            </div>
+            <h3>Copper Flashing &amp; Skylights</h3>
+            <p>Custom hand-soldered chimney crickets, valley flashing, and leak-proof VELUX® solar-powered fresh-air skylights.</p>
+            <button class="service-link" data-open-modal="inspection">Schedule Upgrade →</button>
+          </article>
+
+          <article class="service-card">
+            <div class="service-top">
+              <span class="service-num">05</span>
+            </div>
+            <h3>Commercial TPO &amp; Flat Roofing</h3>
+            <p>Energy-Star® reflective TPO membranes, EPDM, and elastomeric roof coatings engineered for warehouses, retail, and multi-family properties.</p>
+            <button class="service-link" data-open-modal="inspection">Commercial Estimate →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Roof Cost Estimator -->
+    <section class="section section-light" id="estimator">
+      <div class="container">
+        <div class="estimator-wrapper">
+          <div class="estimator-controls">
+            <span class="section-tag">INSTANT BALLPARK</span>
+            <h2 class="section-title">Interactive Roof Cost Estimator</h2>
+            <p class="section-desc">Adjust your home's footprint, material tier, and roof pitch to see a transparent 2026 installed price range.</p>
+
+            <div class="control-group">
+              <div class="control-label">
+                <label for="sqftRange">Roof Area (Square Footage)</label>
+                <strong class="mono" id="sqftValue">2,400 sq ft</strong>
+              </div>
+              <input type="range" id="sqftRange" min="1200" max="4800" step="100" value="2400" />
+              <div class="range-marks">
+                <span>1,200 sq ft</span>
+                <span>3,000 sq ft</span>
+                <span>4,800 sq ft</span>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-title">Select Material System</label>
+              <div class="option-grid" id="materialOptions">
+                <button type="button" class="option-card active" data-material="shingle">
+                  <strong>Architectural Shingle</strong>
+                  <small>GAF HDZ • 50-Yr</small>
+                </button>
+                <button type="button" class="option-card" data-material="impact">
+                  <strong>Class 4 Impact Shingle</strong>
+                  <small>Hail-Rated • Insurance Discount</small>
+                </button>
+                <button type="button" class="option-card" data-material="metal">
+                  <strong>Standing-Seam Metal</strong>
+                  <small>24-Ga Kynar • 60+ Yr</small>
+                </button>
+              </div>
+            </div>
+
+            <div class="control-group">
+              <label class="control-title">Roof Pitch &amp; Complexity</label>
+              <div class="option-grid option-grid-3" id="pitchOptions">
+                <button type="button" class="option-card active" data-pitch="standard">
+                  <strong>Standard (4/12–6/12)</strong>
+                </button>
+                <button type="button" class="option-card" data-pitch="steep">
+                  <strong>Steep (7/12–9/12)</strong>
+                </button>
+                <button type="button" class="option-card" data-pitch="complex">
+                  <strong>Multi-Gable Steep</strong>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-result">
+            <div class="result-badge">ESTIMATED TURNKEY INVESTMENT</div>
+            <div class="result-price" id="estimatePrice">$11,800 – $14,200</div>
+            <p class="result-note">Includes full tear-off, synthetic underlayment, ridge vents, permit fees, and magnetic cleanup.</p>
+
+            <div class="result-breakdown">
+              <div class="breakdown-row">
+                <span>Estimated Install Time</span>
+                <strong id="estimateTimeline">1 – 2 Days</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Warranty Coverage</span>
+                <strong id="estimateWarranty">50-Year Transferable</strong>
+              </div>
+              <div class="breakdown-row">
+                <span>Monthly Financing (Est.)</span>
+                <strong id="estimateMonthly">From $149/mo</strong>
+              </div>
+            </div>
+
+            <button class="btn btn-primary btn-full btn-lg" data-open-modal="inspection">
+              Lock In Exact Drone Quote
+            </button>
+            <small class="result-disclaimer">*Final quote verified via on-site drone measurement &amp; attic inspection.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Craftsmanship & 4-Step Process -->
+    <section class="section section-dark" id="process">
+      <div class="container process-grid">
+        <div class="process-visual">
+          <img src="assets/project-shingle.jpg" alt="Liberty Ridge Roofing certified craftsmen installing ridge cap shingles" loading="lazy" />
+          <div class="process-stat-pill">
+            <span class="pulse-dot"></span>
+            <span>99.4% On-Time Single-Day Completion Rate</span>
+          </div>
+        </div>
+
+        <div class="process-content">
+          <span class="section-tag tag-lime">HOW WE WORK</span>
+          <h2 class="section-title text-white">Zero-Stress 4-Step Process</h2>
+
+          <div class="process-steps" id="processSteps">
+            <div class="process-step active" data-step="0">
+              <div class="step-num">01</div>
+              <div>
+                <h3>Drone &amp; Attic Forensic Audit</h3>
+                <p>We fly high-resolution thermal &amp; RGB drones and inspect attic decking, ventilation, and flashing—delivering a photo report in 30 minutes.</p>
+              </div>
+            </div>
+            <div class="process-step" data-step="1">
+              <div class="step-num">02</div>
+              <div>
+                <h3>Line-Item Proposal &amp; Material Lab</h3>
+                <p>Compare full-size shingle and standing-seam metal samples at your home with fixed, transparent pricing—never hidden change orders.</p>
+              </div>
+            </div>
+            <div class="process-step" data-step="2">
+              <div class="step-num">03</div>
+              <div>
+                <h3>Precision Crew Installation</h3>
+                <p>Our dedicated, background-checked Liberty Ridge crews protect landscaping with tarps &amp; plywood shields while installing to manufacturer spec.</p>
+              </div>
+            </div>
+            <div class="process-step" data-step="3">
+              <div class="step-num">04</div>
+              <div>
+                <h3>Magnetic Sweep &amp; 50-Yr Registration</h3>
+                <p>Triple-pass magnetic nail sweep, final foreman walkthrough, and digital registration of your transferable 50-year warranty.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & FAQ -->
+    <section class="section section-light" id="reviews">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="section-tag">HOMEOWNER STORIES</span>
+          <h2 class="section-title">Trusted by 1,450+ Families</h2>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“Liberty Ridge replaced our 3,400 sq ft roof in a single day. Their crew protected every hydrangea bush, and the matte charcoal standing seam over our porch looks straight out of an architecture magazine.”</p>
+            <div class="review-author">
+              <strong>Marcus &amp; Elena Vance</strong>
+              <span>Oakridge Manor • Standing-Seam Accent</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“After April's hailstorm, two roofers told us to patch it. Liberty Ridge documented 42 hail hits per square, met our adjuster on site, and got a full Class 4 replacement approved.”</p>
+            <div class="review-author">
+              <strong>David K. Thornton</strong>
+              <span>Crestview Estates • Storm Restoration</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p>“Transparent pricing, zero pressure, and the cleanest job site I've ever seen. Not a single stray nail left in our driveway.”</p>
+            <div class="review-author">
+              <strong>Sarah Jenkins</strong>
+              <span>Cedar Hollow • Architectural Shingle</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- FAQ Accordion -->
+        <div class="faq-box">
+          <h3 class="faq-heading">Frequently Asked Questions</h3>
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>How long does a full residential roof replacement take?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Most architectural shingle roofs up to 3,500 sq ft are completed in a single day (7:00 AM to 5:30 PM). Standing-seam metal roofs typically take 2 to 4 days depending on roof complexity.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Do you handle homeowners insurance claims for storm damage?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes. Our certified storm specialists document wind and hail damage using drone imagery and Xactimate® line-item reports, and we meet directly with your insurance adjuster on-site.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                <span>Is your 50-year warranty transferable if I sell my home?</span>
+                <span class="faq-icon">+</span>
+              </button>
+              <div class="faq-answer">
+                <p>Yes! As a GAF Master Elite® and Owens Corning Platinum contractor, our system warranties are 100% transferable to the next homeowner, adding measurable resale value.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-banner-inner">
+        <div>
+          <h2>Ready to Upgrade Your Roof?</h2>
+          <p>Book a zero-obligation drone inspection and get a guaranteed line-item quote within 24 hours.</p>
+        </div>
+        <button class="btn btn-primary btn-lg" data-open-modal="inspection">
+          Schedule Free Inspection
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#hero" class="brand footer-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none">
+              <path d="M3 16L14 5L25 16" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M8 22L14 16L20 22" stroke="#9CE82C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Liberty Ridge</strong>
+            <small>ROOFING &amp; EXTERIORS</small>
+          </span>
+        </a>
+        <p class="footer-desc">Precision architectural roofing, standing-seam metal, and 24/7 storm restoration. Licensed, bonded, and insured.</p>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#estimator">Cost Estimator</a></li>
+          <li><a href="#process">Our Process</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Roof Replacement</a></li>
+          <li><a href="#services">Standing-Seam Metal</a></li>
+          <li><a href="#services">Storm Restoration</a></li>
+          <li><a href="#services">Commercial TPO</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+18005550194">(800) 555-0194</a></li>
+          <li><a href="mailto:quotes@libertyridgeroofing.com">quotes@libertyridgeroofing.com</a></li>
+          <li>Mon–Sat: 7:00 AM – 7:00 PM</li>
+          <li>24/7 Emergency Storm Line</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Liberty Ridge Roofing LLC. All rights reserved.</span>
+      <span>License #LR-88412 • Ready for Vercel Deployment</span>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+    <div class="modal-card modal-lg">
+      <button class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <div class="project-modal-body" id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Free Inspection Modal -->
+  <div class="modal-backdrop" id="inspectionModal" hidden role="dialog" aria-modal="true" aria-labelledby="inspectionModalTitle">
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal aria-label="Close modal">✕</button>
+      <span class="section-tag">FREE DRONE AUDIT</span>
+      <h2 id="inspectionModalTitle">Book Your Free Roof Inspection</h2>
+      <p class="modal-sub">Get a 24-hour photo report and fixed-price proposal—zero pressure.</p>
+
+      <form id="inspectionForm" class="inspection-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="leadName">Full Name</label>
+            <input type="text" id="leadName" required placeholder="Alex Morgan" />
+          </div>
+          <div class="field">
+            <label for="leadPhone">Phone Number</label>
+            <input type="tel" id="leadPhone" required placeholder="(555) 234-5678" />
+          </div>
+        </div>
+        <div class="field">
+          <label for="leadAddress">Property Street Address</label>
+          <input type="text" id="leadAddress" required placeholder="412 Ridgeview Lane" />
+        </div>
+        <div class="field">
+          <label for="leadService">Service Needed</label>
+          <select id="leadService">
+            <option value="Full Roof Replacement">Full Roof Replacement</option>
+            <option value="Standing-Seam Metal">Standing-Seam Metal Roof</option>
+            <option value="Storm / Hail Inspection">Storm / Hail Damage Inspection</option>
+            <option value="Repair / Skylight / Gutter">Repair, Skylight, or Copper Flashing</option>
+          </select>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full btn-lg">Confirm Free Inspection</button>
+      </form>
+
+      <div id="inspectionSuccess" class="form-success" hidden>
+        <div class="success-icon">✓</div>
+        <h3>Inspection Request Confirmed!</h3>
+        <p>A Liberty Ridge project specialist will reach out within 15 minutes to confirm your drone audit window.</p>
+        <button class="btn btn-outline-dark" data-close-modal>Back to Portfolio</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
